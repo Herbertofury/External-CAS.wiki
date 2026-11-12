@@ -9,6 +9,9 @@ A release requires all gates below to pass on the exact packaged build.
 - [ ] Actual asset discovery, real Sim import and complete rendered appearance.
 - [ ] Creation and editing preserve appearance, outfits, colors, genetics,
   forms and all unsupported state.
+- [ ] Full tyjokr-based color sliders across all CAS items/swatches, including
+  original EA/CC textures, actual per-swatch ranges and alpha/material behavior;
+  packed native values, untouched lanes, reset/presets and save/reopen qualify.
 - [ ] Fast browse, search, filters, previews and selection on representative
   large libraries, including missing and broken content.
 - [ ] Correct rigs, materials, clothing and deformation during posing and
@@ -22,6 +25,9 @@ A release requires all gates below to pass on the exact packaged build.
   Apply back to Live without entering in-game CAS. Exact identity, revisions,
   idempotence, readback, reload and rollback qualify, preserving CC and occult/hybrid state.
 - [ ] A versioned compatibility suite is rerun for installed game updates.
+- [ ] Standalone editing survives game launch/selection/reconnect; explicit
+  mode and household switching preserve every Sim's drafts/undo/conflicts and
+  never route stale asynchronous results to a different target.
 - [ ] Multiple real Sims, body types, outfits, skin tones, hair, accessories
   and creator content tested.
 - [ ] Failed writes, cancellation, crashes, long sessions, missing data,

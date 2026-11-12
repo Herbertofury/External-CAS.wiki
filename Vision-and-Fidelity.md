@@ -41,3 +41,16 @@ reserved to its owning work; tests use disposable state when available.
 
 The scope is tracked in [milestone 1](https://github.com/Herbertofury/External-CAS/milestone/1)
 and [issues 1–4](https://github.com/Herbertofury/External-CAS/issues).
+
+Standalone, CAS Sync and Live Link/Apply are distinct user-selected modes.
+Launching the game, entering/exiting CAS, changing the selected Sim or
+reconnecting must never replace an independent draft or apply changes. Household
+switching needs prominent exact identity/target indicators and preserved per-Sim
+draft/undo/conflict state, including large families and same-name Sims.
+
+Full color-slider support for every CAS item/swatch is required, using the
+owner-supplied tyjokr November 5 update as the behavior/compatibility base.
+This includes original EA textures, CC, hue/saturation/brightness/opacity,
+selected-swatch ranges, persistent exact native color values and safe reset and
+save/reopen. The implementation and acceptance are tracked in
+[issue 6](https://github.com/Herbertofury/External-CAS/issues/6).

@@ -43,3 +43,16 @@ Component throughput is not a substitute for measured UI behavior.
 Private source packages, Sim files, derivatives, screenshots and local pin
 manifests are excluded from the public project. Reproducible source commands
 and sanitized evidence accompany qualified source checkpoints.
+
+The first native source checkpoint is now on public main through
+[PR 5](https://github.com/Herbertofury/External-CAS/pull/5), with a subsequent
+Windows metadata-fixture correction in
+[PR 7](https://github.com/Herbertofury/External-CAS/pull/7). Hosted Windows source
+checks passed for both PR heads. These are development source checkpoints,
+not a finished application or qualified installer.
+
+Local work has additionally exercised all four native GPU color controls on
+real CC, exact per-swatch metadata decoding, surgical native color saves and
+close/reopen with matching packed values/target/geometry. Full color/material
+and game round-trip qualification remain open in
+[issue 6](https://github.com/Herbertofury/External-CAS/issues/6).
