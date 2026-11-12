@@ -25,6 +25,15 @@ a finished release.
 - Native BGEO, DMAP and BOND deformation components match retained source-tool
   arrays across explicit real installed resources. Combined full-Sim morphology
   and modifier tuning remain separate open gates.
+- Whole imported-Sim viewing now loads the original room, native rig and actual
+  CLIP18 CAS stand idle. The exact public source executable passed a private
+  real-Sim launch check with source pins and unchanged original files.
+- Native packed color edits survive verified recovery save, close and reopen;
+  the fixed whole-Sim preview matched the restored viewport pixel for pixel in
+  the retained case. Complete material/color appearance remains unaccepted.
+- The Rust shader reader and native D3D11On12 boundary now load original local
+  CAS vertex/pixel programs. Controlled paired-stage draws match their expected
+  output; this is not yet the application's accepted full material renderer.
 
 ## Current work
 
@@ -47,9 +56,17 @@ and sanitized evidence accompany qualified source checkpoints.
 The first native source checkpoint is now on public main through
 [PR 5](https://github.com/Herbertofury/External-CAS/pull/5), with a subsequent
 Windows metadata-fixture correction in
-[PR 7](https://github.com/Herbertofury/External-CAS/pull/7). Hosted Windows source
-checks passed for both PR heads. These are development source checkpoints,
+[PR 7](https://github.com/Herbertofury/External-CAS/pull/7) and whole-Sim/native
+engine boundaries in [PR 8](https://github.com/Herbertofury/External-CAS/pull/8).
+Hosted Windows source checks passed for those PR heads. These are source checkpoints,
 not a finished application or qualified installer.
+
+The [source-linked engine map](https://github.com/Herbertofury/External-CAS/blob/main/docs/engine/ENGINE_CAS_IMPLEMENTATION_MAP.md)
+tracks actual CAS shader families, room pass behavior and native API boundaries.
+Parallel source analysis is resolving native material composition, vertex
+decoding, feature selection and original UI execution. The full source UI is
+not integrated. Existing reference atlas/light/camera behavior cannot establish
+indistinguishable appearance, and all complete-CAS/release gates remain open.
 
 Local work has additionally exercised all four native GPU color controls on
 real CC, exact per-swatch metadata decoding, surgical native color saves and

@@ -17,7 +17,13 @@ The core boundaries are:
 - **Animation:** source rig and CLIP intake, supported components, hierarchy,
   inverse binds and GPU palettes with unsupported data retained.
 - **Viewport:** depth, native coordinates, original geometry/textures and
-  skinning; normals account for nonrigid transformations.
+  skinning. An original-stage D3D11On12 path shares the wgpu DX12 device/queue;
+  complete native planes, input packing, pass states and presentation remain
+  qualification gates. The source CAS vertex stage has specific normal/tangent
+  deformation rules; generic skinning cannot substitute for those rules.
+- **Source UI:** locally installed original movies, manifest placement, fonts,
+  atlases and typed native host calls. A Rust Ruffle interpreter adapter is being
+  integrated; unhandled calls and VM errors remain explicit.
 - **Recovery:** verified project revisions and append-only, hash-checked
   editor context snapshots with torn-write fallback.
 
