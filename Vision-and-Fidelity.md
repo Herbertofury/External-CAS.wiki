@@ -6,6 +6,13 @@ find its appearance and behavior indistinguishable in the qualified workflows.
 The external application owns the room, renderer, camera, Sim, editor, poses
 and animation. The game provides synchronization and compatibility verification.
 
+The entire installed CAS interface is the fidelity reference, including its
+room, UI, icons, fonts, controls and behavior. Authorized game resources are
+read locally and kept out of the source repository and application package.
+Temporary vector controls and a fitted background are development scaffolding;
+they do not satisfy this requirement. Engine-dependent behavior needs a native
+implementation with its necessity, fidelity and measured benefit documented.
+
 Fidelity covers:
 
 - Actual game and installed creator assets, proportions and rigs.
@@ -24,3 +31,13 @@ cannot establish the appearance of an imported Sim.
 The performance ambition is substantial improvement over the game, particularly
 with large libraries. Improvement ratios will be reported only with actual
 application measurements, a stated workload, hardware, cache state and baseline.
+
+Live-mode workflow: select the exact Sim in gameplay, open that same Sim in
+external full CAS, edit externally, review changes and explicitly Apply back to
+Live without entering in-game CAS. Identity/revisions, concurrent changes,
+readback, persistence and rollback must qualify while preserving outfits, CC,
+occult/hybrid forms and unsupported fields. The active Apex session remains
+reserved to its owning work; tests use disposable state when available.
+
+The scope is tracked in [milestone 1](https://github.com/Herbertofury/External-CAS/milestone/1)
+and [issues 1–4](https://github.com/Herbertofury/External-CAS/issues).

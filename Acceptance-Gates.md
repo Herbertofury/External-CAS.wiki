@@ -4,6 +4,8 @@ A release requires all gates below to pass on the exact packaged build.
 
 - [ ] Native standalone CAS room, rendering, editing and posing.
 - [ ] Visual and interaction comparisons establish in-game CAS fidelity.
+- [ ] Actual installed UI resources, icons, typography, room and full control
+  behavior qualify; necessary native ports document fidelity and measured benefit.
 - [ ] Actual asset discovery, real Sim import and complete rendered appearance.
 - [ ] Creation and editing preserve appearance, outfits, colors, genetics,
   forms and all unsupported state.
@@ -16,6 +18,10 @@ A release requires all gates below to pass on the exact packaged build.
   conflict detection and recovery verified with readback and reload.
 - [ ] Separate CAS and Live synchronization qualify in disposable profiles,
   with stale/concurrent-state handling and review before applying changes.
+- [ ] Select a Sim in Live → edit the same Sim in external full CAS → explicitly
+  Apply back to Live without entering in-game CAS. Exact identity, revisions,
+  idempotence, readback, reload and rollback qualify, preserving CC and occult/hybrid state.
+- [ ] A versioned compatibility suite is rerun for installed game updates.
 - [ ] Multiple real Sims, body types, outfits, skin tones, hair, accessories
   and creator content tested.
 - [ ] Failed writes, cancellation, crashes, long sessions, missing data,

@@ -22,6 +22,9 @@ a finished release.
   dependencies block stale restoration. Future session schemas are preserved.
 - Actual imported appearance data and installed numeric resource priorities
   now feed native rig, outfit, TONE and morph dependency planning.
+- Native BGEO, DMAP and BOND deformation components match retained source-tool
+  arrays across explicit real installed resources. Combined full-Sim morphology
+  and modifier tuning remain separate open gates.
 
 ## Current work
 
@@ -33,8 +36,9 @@ a finished release.
 - Actual populated-application performance qualification, packaging,
   clean-environment testing and release preparation.
 
-The persistent metadata cache and scoped indexed search are being integrated
-and profiled. Component throughput is not a substitute for measured UI behavior.
+The persistent metadata cache and scoped indexed search are integrated. Actual
+source thumbnails, swatch grouping and installed GFX/font reuse are in progress.
+Component throughput is not a substitute for measured UI behavior.
 
 Private source packages, Sim files, derivatives, screenshots and local pin
 manifests are excluded from the public project. Reproducible source commands
