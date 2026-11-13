@@ -1,6 +1,6 @@
 # Development status
 
-Updated 12 November 2026. This page describes active implementation rather than
+Updated 13 November 2026. This page describes active implementation rather than
 a finished release.
 
 ## Verified native components
@@ -34,6 +34,10 @@ a finished release.
 - The Rust shader reader and native D3D11On12 boundary now load original local
   CAS vertex/pixel programs. Controlled paired-stage draws match their expected
   output; this is not yet the application's accepted full material renderer.
+- An opt-in original source UI actor now runs in the native application using
+  installed movies, fonts and literal localization data on the shared GPU.
+  Full initialization, live Sim data, layout and editing-service behavior
+  remain explicit open gates.
 
 ## Current work
 
@@ -58,14 +62,19 @@ The first native source checkpoint is now on public main through
 Windows metadata-fixture correction in
 [PR 7](https://github.com/Herbertofury/External-CAS/pull/7) and whole-Sim/native
 engine boundaries in [PR 8](https://github.com/Herbertofury/External-CAS/pull/8).
+The original UI runtime, packed native shader geometry, material operators and
+source sampler work are merged in
+[PR 9](https://github.com/Herbertofury/External-CAS/pull/9). Its exact head passed
+hosted Windows tests, application build and publication-boundary checks.
 Hosted Windows source checks passed for those PR heads. These are source checkpoints,
 not a finished application or qualified installer.
 
 The [source-linked engine map](https://github.com/Herbertofury/External-CAS/blob/main/docs/engine/ENGINE_CAS_IMPLEMENTATION_MAP.md)
 tracks actual CAS shader families, room pass behavior and native API boundaries.
 Parallel source analysis is resolving native material composition, vertex
-decoding, feature selection and original UI execution. The full source UI is
-not integrated. Existing reference atlas/light/camera behavior cannot establish
+decoding, feature selection and original UI execution. The source UI actor is
+integrated behind explicit inspection options; full source UI behavior is not
+accepted. Existing reference atlas/light/camera behavior cannot establish
 indistinguishable appearance, and all complete-CAS/release gates remain open.
 
 Local work has additionally exercised all four native GPU color controls on
