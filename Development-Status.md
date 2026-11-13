@@ -36,8 +36,9 @@ a finished release.
   output; this is not yet the application's accepted full material renderer.
 - An opt-in original source UI actor now runs in the native application using
   installed movies, fonts and literal localization data on the shared GPU.
-  Full initialization, live Sim data, layout and editing-service behavior
-  remain explicit open gates.
+  Verified draft identity now crosses a revision-checked worker boundary; stale
+  source frames and Undo/Redo requests are refused. Full initialization, layout
+  and editing-service behavior remain explicit open gates.
 
 ## Current work
 
@@ -66,6 +67,11 @@ The original UI runtime, packed native shader geometry, material operators and
 source sampler work are merged in
 [PR 9](https://github.com/Herbertofury/External-CAS/pull/9). Its exact head passed
 hosted Windows tests, application build and publication-boundary checks.
+The source camera equations, revision-checked editor bridge, shared native/wgpu
+depth, static menu reader and clothing BC3 export are merged in
+[PR 10](https://github.com/Herbertofury/External-CAS/pull/10). Its exact head passed
+325 Windows tests, application build and publication-boundary checks;
+17 additional source-dependent checks stay explicitly opt-in.
 Hosted Windows source checks passed for those PR heads. These are source checkpoints,
 not a finished application or qualified installer.
 
@@ -82,3 +88,10 @@ real CC, exact per-swatch metadata decoding, surgical native color saves and
 close/reopen with matching packed values/target/geometry. Full color/material
 and game round-trip qualification remain open in
 [issue 6](https://github.com/Herbertofury/External-CAS/issues/6).
+
+Startup work is measured in the actual application. An optimized development
+build reached a real Sim in 12.33 seconds; the retained edit/save/reopen case
+reached its first Sim in 11.21 seconds and restored it in 8.55 seconds. These
+limited-source measurements do not qualify a complete large library or
+instant startup. Parallel work targets repeated package-index validation,
+source discovery, assembly and the original UI initialization queue.
