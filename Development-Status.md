@@ -3,6 +3,14 @@
 Updated 13 November 2026. This page describes active implementation rather than
 a finished release.
 
+## Creator Studio update, 28 November 2026
+
+[PR #46](https://github.com/Herbertofury/External-CAS/pull/46) now implements the native capture/media service and full console command surface: every stored outfit/form, separate stills and standing/360 GIF/MP4s, cinematic cuts, combined films, lossless masters, local music editing, native review, cancellation/resume, byte-bound approval, selective regeneration and prepared sharing packs for the five requested sites.
+
+Source-independent media, workflow, recovery and source-preservation checks have executed, including independent decoding and actual offscreen native renderer/UI proof. Windows source checks are attached to the PR; current status must be read there. Real installed-Sim appearance, populated Windows/audio-device behavior, authenticated automatic posting and distributable release acceptance remain open. See [[Creator Studio]] for commands, evidence and the precise feature boundary.
+
+The earlier component evidence below retains its original scope.
+
 ## Verified native components
 
 - Recovered the richer unpublished rendering, body/skin, pose and draft work;
