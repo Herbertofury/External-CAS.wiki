@@ -13,6 +13,7 @@ full-Sim, fidelity, compatibility and distribution gates.
 
 - [[Vision and Fidelity]] — the product standard.
 - [[Development Status]] — working components and current gaps.
+- [[Creator Studio]] — native outfit/form captures, Rust media, music, review, CLI and sharing status.
 - [[Acceptance Gates]] — the evidence required before a release.
 - [[Architecture]] — ownership of rendering, editing and compatibility.
 - [[Saving and Recovery]] — native data preservation and conflict handling.
